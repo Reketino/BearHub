@@ -8,7 +8,6 @@ PATHS = [
     "/dev/input/event5",
 ]
 
-
 devices = []
 
 for path in PATHS:
