@@ -26,7 +26,6 @@ for path in PATHS:
             f"{error}"
         )
 
-
 print()
 print("Listening for ALL events.")
 print("Press G1-G9.")
