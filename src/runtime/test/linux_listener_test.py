@@ -32,7 +32,6 @@ print("Press G1-G9.")
 print("Press Ctrl+C to stop.")
 print()
 
-
 try:
     while True:
         readable, _, _ = select(
