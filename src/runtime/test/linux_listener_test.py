@@ -2,7 +2,6 @@ from select import select
 
 from evdev import InputDevice
 
-
 PATHS = [
     "/dev/input/event3",
     "/dev/input/event5",
