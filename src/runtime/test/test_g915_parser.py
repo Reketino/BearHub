@@ -6,7 +6,6 @@ from runtime.linux.g915_parser import G915XParser
 
 REPORT_LENGTH = 17
 
-
 def create_report(
     byte_14: int = 0,
     byte_15: int = 0,
