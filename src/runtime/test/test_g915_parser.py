@@ -3,7 +3,6 @@ import unittest
 
 from runtime.linux.g915_parser import G915XParser
 
-
 REPORT_LENGTH = 17
 
 def create_report(
@@ -19,7 +18,6 @@ def create_report(
     report[15] = byte_15
 
     return bytes(report)
-
 
 class TestG915XParser(unittest.TestCase):
 
