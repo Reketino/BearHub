@@ -8,7 +8,6 @@ from runtime.linux.hidraw_reader import (
     ReaderState,
 )
 
-
 class FakeHidrawDevice:
     """Simulated HIDRAW device for lifecycle tests."""
 
