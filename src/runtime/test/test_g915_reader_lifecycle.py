@@ -19,7 +19,6 @@ class FakeHidrawDevice:
     def close(self):
         self.closed = True
 
-
 class TestHidrawReaderLifecycle(unittest.TestCase):
 
     def setUp(self):
