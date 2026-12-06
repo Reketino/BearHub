@@ -118,29 +118,28 @@ class TestHidrawReaderLifecycle(unittest.TestCase):
             reader._is_disconnected(error)
     )
 
-    
-def test_eio_sets_disconnected_state(self):
-    error = OSError(5, "Input/output error")
+    def test_eio_sets_disconnected_state(self):
+        error = OSError(5, "Input/output error")
 
-    self.open_device.return_value = self.device
+        self.open_device.return_value = self.device
 
-    with patch(
-        "runtime.linux.hidraw_reader.os.read",
-        side_effect=error,
-    ):
-        reader = self.create_reader()
-        reader.start()
+        with patch(
+            "runtime.linux.hidraw_reader.os.read",
+            side_effect=error,
+        ):
+            reader = self.create_reader()
+            reader.start()
 
-        thread = reader._thread
-        thread.join(timeout=2)
+            thread = reader._thread
+            thread.join(timeout=2)
 
-    self.assertFalse(thread.is_alive())
-    self.assertEqual(
-        reader.state,
-        ReaderState.DISCONNECTED,
-    )
-    self.assertIn(error, self.errors)
-    self.assertTrue(self.device.closed)
+        self.assertFalse(thread.is_alive())
+        self.assertEqual(
+            reader.state,
+            ReaderState.DISCONNECTED,
+        )
+        self.assertIn(error, self.errors)
+        self.assertTrue(self.device.closed)
 
 def test_eio_sets_disconnected_state(self):
     error = OSError(5, "Input/output error")
