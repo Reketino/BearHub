@@ -8,7 +8,6 @@ from runtime.linux.hidraw_reader import (
     ReaderState,
 )
 
-
 def handle_event(event: G915XEvent) -> None:
     action = "PRESSED" if event.pressed else "RELEASED"
     print(f"{event.key}: {action}")
