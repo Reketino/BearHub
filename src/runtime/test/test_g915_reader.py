@@ -12,7 +12,6 @@ def handle_event(event: G915XEvent) -> None:
     action = "PRESSED" if event.pressed else "RELEASED"
     print(f"{event.key}: {action}")
 
-
 def handle_error(error: Exception) -> None:
     error_number = getattr(error, "errno", None)
 
