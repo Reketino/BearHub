@@ -27,7 +27,6 @@ def handle_error(error: Exception) -> None:
     else:
         print(f"HIDRAW ERROR: {error}")
 
-
 def main() -> None:
     reader = HidrawReader(
         on_event=handle_event,
