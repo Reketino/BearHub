@@ -1,4 +1,3 @@
-
 import time
 
 from runtime.linux.g915_parser import G915XEvent
