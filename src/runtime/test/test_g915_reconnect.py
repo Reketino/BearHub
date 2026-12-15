@@ -6,7 +6,6 @@ from runtime.linux.reconnect_manager import (
     ReconnectState,
 )
 
-
 def handle_event(event: G915XEvent) -> None:
     action = "PRESSED" if event.pressed else "RELEASED"
     print(f"{event.key}: {action}")
@@ -14,7 +13,6 @@ def handle_event(event: G915XEvent) -> None:
 
 def handle_error(error: Exception) -> None:
     print(f"RECONNECT ERROR: {error}")
-
 
 def main() -> None:
     manager = ReconnectManager(
