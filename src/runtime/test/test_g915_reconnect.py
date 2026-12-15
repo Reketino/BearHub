@@ -14,7 +14,6 @@ def handle_event(event: G915XEvent) -> None:
 def handle_error(error: Exception) -> None:
     print(f"RECONNECT ERROR: {error}")
 
-
 def main() -> None:
     manager = ReconnectManager(
         on_event=handle_event,
