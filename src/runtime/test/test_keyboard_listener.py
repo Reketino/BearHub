@@ -3,7 +3,6 @@ import time
 
 from runtime.linux.keyboard_listener import KeyboardListener
 
-
 def on_key_pressed(key: str) -> None:
     print(f"Detected trigger: {key}")
 
