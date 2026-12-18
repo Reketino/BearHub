@@ -2,7 +2,6 @@ import time
 
 from runtime.linux_macro_listener import LinuxMacroListener
 
-
 def main():
     listener = LinuxMacroListener()
 
