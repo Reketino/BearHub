@@ -4,7 +4,6 @@ import time
 from models.macro import Macro
 from runtime.macro_engine import MacroEngine
 
-
 def main() -> None:
     engine = MacroEngine()
 
