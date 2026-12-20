@@ -11,7 +11,6 @@ from runtime.linux.reconnect_manager import (
     ReconnectState,
 )
 
-
 class FakeReader:
     """Simulated reader for reconnect tests."""
 
