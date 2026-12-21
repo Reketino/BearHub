@@ -25,7 +25,6 @@ class FakeReader:
     def stop(self):
         self.stopped = True
 
-
 class TestReconnectManager(unittest.TestCase):
 
     def setUp(self):
