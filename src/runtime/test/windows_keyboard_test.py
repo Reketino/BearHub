@@ -18,7 +18,6 @@ KEYS = {
 
 last_event_time = None
 
-
 def on_key_event(event):
     global last_event_time
 
