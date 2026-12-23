@@ -44,6 +44,12 @@ class G915XParser:
             return []
 
         key_code = report[G_KEY_BYTE_INDEX]
+        print(
+            f"HID DEBUG: "
+            f"report_id={report[0]:#04x}, "
+            f"key_code={key_code:#04x}, "
+            f"mapped={G_KEY_MAPPING.get(key_code)}"
+        )
 
         current_pressed = G_KEY_MAPPING.get(key_code)
 
