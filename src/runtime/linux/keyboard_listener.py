@@ -112,7 +112,13 @@ class KeyboardListener:
 
         except Exception as error:
             if not self._stop_event.is_set():
-                print(f"Keyboard listener error: {error}")
+                import traceback
+
+            print(
+                f"Keyboard listener error: "
+                f"{type(error).__name__}: {error!r}"
+            )
+            traceback.print_exc()
 
         finally:
             self._ungrab_all()
