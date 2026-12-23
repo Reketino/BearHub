@@ -15,7 +15,6 @@ KEYS = {
     "f21": "G9",
 }
 
-
 last_event_time = None
 
 def on_key_event(event):
