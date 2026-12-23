@@ -112,7 +112,13 @@ class KeyboardListener:
 
         except Exception as error:
             if not self._stop_event.is_set():
-                print(f"Keyboard listener error: {error}")
+                import traceback
+
+            print(
+                f"Keyboard listener error: "
+                f"{type(error).__name__}: {error!r}"
+            )
+            traceback.print_exc()
 
         finally:
             self._ungrab_all()
@@ -194,12 +200,6 @@ class KeyboardListener:
         self._display.sync()
 
     def _handle_event(self, event) -> None:
-        print(
-            f"X11 event received: "
-            f"type={event.type}, "
-            f"detail={event.detail}"
-        )
-
         if event.type != X.KeyPress:
             return
 
@@ -210,6 +210,8 @@ class KeyboardListener:
             return
 
         trigger_value, suppress = trigger
+
+        print(f"Keyboard trigger detected: {trigger_value}")
 
         if suppress:
             self._allow_keyboard(X.AsyncKeyboard)
