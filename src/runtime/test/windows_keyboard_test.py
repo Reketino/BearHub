@@ -2,7 +2,6 @@ import time
 
 import keyboard
 
-
 KEYS = {
     "f13": "G1",
     "f14": "G2",
