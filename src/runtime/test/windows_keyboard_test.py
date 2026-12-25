@@ -41,7 +41,6 @@ def on_key_event(event):
         f"delta={delta_ms:>7.2f} ms"
     )
 
-
 print("Windows keyboard diagnostic started.")
 print()
 print("Press G2 once.")
