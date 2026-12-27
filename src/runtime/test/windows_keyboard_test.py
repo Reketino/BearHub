@@ -49,7 +49,6 @@ print()
 
 keyboard.hook(on_key_event)
 
-
 try:
     keyboard.wait()
 
