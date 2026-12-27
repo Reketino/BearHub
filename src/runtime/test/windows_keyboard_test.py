@@ -47,7 +47,6 @@ print("Press G2 once.")
 print("Then press Ctrl+C to stop.")
 print()
 
-
 keyboard.hook(on_key_event)
 
 
