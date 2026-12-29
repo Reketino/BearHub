@@ -3,7 +3,6 @@ from collections.abc import Callable
 from runtime.linux.g915_parser import G915XEvent
 from runtime.linux.reconnect_manager import ReconnectManager
 
-
 class LinuxMacroListener:
     """Connects Linux HIDRAW G-key events to the macro engine."""
 
