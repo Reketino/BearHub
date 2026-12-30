@@ -1,4 +1,3 @@
-
 import sys
 
 from models.macro import Macro
