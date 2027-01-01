@@ -4,7 +4,6 @@ from models.macro import Macro
 from runtime.macro_executor import MacroExecutor
 from constants.g_keys import G_KEY_TO_INPUT_ID
 
-
 if sys.platform.startswith("linux"):
     from runtime.linux_macro_listener import LinuxMacroListener
     from runtime.linux.keyboard_listener import KeyboardListener
