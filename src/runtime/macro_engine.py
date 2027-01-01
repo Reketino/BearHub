@@ -10,7 +10,6 @@ if sys.platform.startswith("linux"):
 else:
     from runtime.windows_macro_listener import WindowsMacroListener
 
-
 class MacroEngine:
     def __init__(self):
         self.profile: list[Macro] = []
